@@ -103,7 +103,7 @@ int main() {
     do{
         int choice;
         cout << endl;
-        cout<< _________ "Enter your choice: "; << endl;
+        cout<< " ___________Enter your choice: ___________" << endl;
         cout << "1. Add Train" << endl;
         cout << "2. Display All Trains" << endl;
         cout << "3. Search Train by Number" << endl;
